@@ -32,7 +32,7 @@ A modern React application for browsing and viewing details of Pokémon. This pr
 
    ```bash
    git clone <repository-url>
-   cd swift-test-2
+   cd simple-pokemon-api
    ```
 
 2. Install dependencies:
