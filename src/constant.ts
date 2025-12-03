@@ -1,0 +1,2 @@
+export const INITIAL_URL = "https://pokeapi.co/api/v2/pokemon?limit=20";
+export const getPokemonImage = (pokemonId: number) => `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${pokemonId}.png`
